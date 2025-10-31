@@ -1,0 +1,23 @@
+{
+  "name": "detz-guided-tasks",
+  "version": "1.0.0",
+  "description": "Guided Practical Tasks for DETZ Global AI Innovation Division",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watchAll=false"
+  },
+  "keywords": [],
+  "author": "Sudesi Samarakoon",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}
